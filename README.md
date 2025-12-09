@@ -7,13 +7,13 @@
 ## 📦 安装方法
 
 1. 进入你的 ComfyUI 根目录下的 `custom_nodes` 文件夹：
-   ```bash
    cd ComfyUI/custom_nodes
-克隆本插件仓库：
-Bash
-编辑
-git clone https://github.com/Bzbaozi/comfyui-YK-nanobanana.git
-重启 ComfyUI，节点将自动加载。
+
+2.克隆本插件仓库：
+  git clone https://github.com/Bzbaozi/comfyui-YK-nanobanana.git
+
+3.重启 ComfyUI，节点将自动加载。
+
 ⚙️ 使用说明
 在 ComfyUI 节点菜单中搜索 "YK Nano Banana" 或 "影客AI"。
 添加节点到工作流。
@@ -22,7 +22,7 @@ git clone https://github.com/Bzbaozi/comfyui-YK-nanobanana.git
 💡 提示：首次使用前，请确保已安装所需依赖（如有），详见节点内部提示。
 
 📬 联系作者
-如果你遇到问题、有功能建议，或想合作开发，欢迎联系我！（本人是纯小白，有问题可以提，但我不一定有能力快速解决，我全是AI帮我写的代码，连github也是AI教我怎么传的）
+如果你遇到问题、有功能建议，欢迎联系我！（本人是纯小白，有问题可以提，但我不一定有能力快速解决，我全是AI帮我写的代码，连github也是AI教我怎么传的）
 
 QQ: 534560194
 邮箱: 534560194@qq.com
